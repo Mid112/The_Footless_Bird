@@ -1,0 +1,9 @@
+Only Wings narration
+
+The built-in readings were synthesized with Piper using the en_US-ljspeech-medium English voice. The voice was trained by Bryce Beattie on the public-domain LJ Speech reading dataset. The site serves the finished recordings.
+
+Voice model card
+https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/ljspeech/medium/MODEL_CARD
+
+LJ Speech Dataset
+https://keithito.com/LJ-Speech-Dataset/

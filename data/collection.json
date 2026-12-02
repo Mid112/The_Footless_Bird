@@ -1,0 +1,2723 @@
+{
+  "title": "Only Wings",
+  "work": "Reverend Insanity",
+  "collection_scope": "Reader's collection from roughly the first 400 chapters. Individual chapters and unmarked speakers are unverified.",
+  "editorial_note": "The selected lines and collected passages use the submitted wording with paste formatting normalized. Section narrations and entry-level spoken summaries are original. Null chapters, attributions, or summaries are open fields. Source line numbers refer to the uploaded Markdown.",
+  "main_order": [
+    "only-wings",
+    "elders-seat",
+    "one-shadow",
+    "before-the-leap",
+    "price-of-a-life",
+    "firewood",
+    "moon-in-the-water",
+    "a-dream"
+  ],
+  "sections": [
+    {
+      "id": "only-wings",
+      "title": "Only Wings",
+      "kind": "main",
+      "narration": "Picture a branch passing beneath those wings. Another bird might settle there until morning. Fang Yuan smiles when he speaks of this one. He could give up his search for eternal life. The bird has never had that choice.",
+      "selected_line": "Because it has no legs, only wings, thus it has no choice but to fly. When it lands, that signifies its destruction.",
+      "quote_position": "before_narration",
+      "entries": [
+        {
+          "id": "the-footless-bird",
+          "title": "The footless bird",
+          "kind": "Dialogue",
+          "attribution": "Fang Yuan gives the explanation. The other speaker is unnamed in the paste.",
+          "chapter": null,
+          "spoken_summary": "Fang Yuan explains his affection for a bird that will spend its whole life in the air. The first place it lands will also be its last.",
+          "passages": [
+            {
+              "source_lines": [
+                138,
+                141
+              ],
+              "text": "Fang Yuan, however, smirked and laughed: “I like the footless bird, do you know why?” He smiled, but the sight was horrifying. “Why?” “Because it has no legs, only wings, thus it has no choice but to fly. When it lands, that signifies its destruction.”"
+            }
+          ]
+        },
+        {
+          "id": "fly-or-die",
+          "title": "One chance",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "An entire wager fits into the distance between taking flight and touching down.",
+          "passages": [
+            {
+              "source_lines": [
+                142,
+                142
+              ],
+              "text": "Betting it all in one chance, fly or die!"
+            }
+          ]
+        },
+        {
+          "id": "on-the-bird",
+          "title": "The author on the footless bird",
+          "kind": "Author’s note",
+          "attribution": "Marked as the author's note in the collection.",
+          "chapter": null,
+          "spoken_summary": "In the author's reading, the bird embodies the cruelty of the demonic path. Some of that cruelty falls on others. The person who chooses it demands even more of himself.",
+          "passages": [
+            {
+              "source_lines": [
+                143,
+                143
+              ],
+              "text": "Author’s note: What is demonic path? A kind of path, that has its own ideology and beliefs. Towards what a demonic path is, everyone has their unique understanding towards it, but to me, the footless bird embodied a kind of demonic spirit. Demonic path is cruel, not only to others, but more towards oneself. Thus, it is not well liked by the masses."
+            }
+          ]
+        },
+        {
+          "id": "the-paths-people-make",
+          "title": "A road of one's own",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A wide road may suit the people who made it. Each traveler still has to decide where it leads them.",
+          "passages": [
+            {
+              "source_lines": [
+                137,
+                137
+              ],
+              "text": "The paths in this world are carved out by humans. Everyone has their own paths, no matter how wide others’ path is, it might not suit you. We are both walking on our own paths, what is there to worry?”"
+            }
+          ]
+        },
+        {
+          "id": "the-impossible",
+          "title": "An unlikely pleasure",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "There is pleasure in attempting something that looks impossible. Even heaven gives the struggle a worthy opponent.",
+          "passages": [
+            {
+              "source_lines": [
+                134,
+                134
+              ],
+              "text": "Creating a miracle out of the impossible, it was his favourite thing to do."
+            },
+            {
+              "source_lines": [
+                277,
+                277
+              ],
+              "text": "Competing with men, competing with Heaven—that was the fun of life."
+            }
+          ]
+        },
+        {
+          "id": "desire-for-immortality",
+          "title": "What could rival immortality?",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Measured against eternal life, wealth can be piled up, beauty fades, and reputation lives in other people's mouths. Fear, exhaustion, and pain become things Fang Yuan expects to meet along the way.",
+          "passages": [
+            {
+              "source_lines": [
+                182,
+                186
+              ],
+              "text": "The highest point for a lifeform was to reach immortality; their greatest desire was immortality. Wealth was merely a hoarding addiction. Men and women were just primal instincts. Reputation was just bullshit people spew about you, carrying the stench of depravity. People who pursued wealth, beauty, reputation, and status were shortsighted."
+            },
+            {
+              "source_lines": [
+                187,
+                189
+              ],
+              "text": ": for immortality, fear could not stop him; he would charge forward relentlessly. For immortality, laziness would not stop him; he would never slack even for a moment. For immortality, pain could not stop him; gods and demons could not stop him; even heaven and earth could not stop him."
+            }
+          ]
+        },
+        {
+          "id": "as-grand-as-heaven",
+          "title": "An ambition as large as the sky",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The size of a human body seems a poor limit to place on a human ambition.",
+          "passages": [
+            {
+              "source_lines": [
+                268,
+                268
+              ],
+              "text": "If man did not have aspirations as grand as heaven, they would be letting down their eight-foot body."
+            }
+          ]
+        },
+        {
+          "id": "purpose-note",
+          "title": "An action with a purpose",
+          "kind": "Reader’s notes",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The question behind an action is what it moves him toward.",
+          "passages": [
+            {
+              "source_lines": [
+                18,
+                18
+              ],
+              "text": "Action with a goal"
+            }
+          ]
+        }
+      ],
+      "selected_from": "the-footless-bird"
+    },
+    {
+      "id": "elders-seat",
+      "title": "The Elder’s Seat",
+      "kind": "main",
+      "narration": "The clan offers Fang Yuan resources, respect, and a seat among the elders. Each gift gives it a claim on him. An elder’s title helps him cultivate. When that work is done, he can get up from the seat that others spend their lives trying to reach.",
+      "selected_line": "The identity of clan elder was to cultivate better, that is its only purpose to me.",
+      "quote_position": "before_narration",
+      "entries": [
+        {
+          "id": "the-elders-seat",
+          "title": "A title he can leave behind",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Fang Yuan can value an elder's title while it helps him cultivate and set it down when it begins to hold him. Even the leadership of the Shang clan holds little appeal.",
+          "passages": [
+            {
+              "source_lines": [
+                126,
+                127
+              ],
+              "text": "how can one have everything he wishes for? Letting go, willingness to let go, among taking and letting go, that is life. The identity of clan elder was to cultivate better, that is its only purpose to me. To pursue eternal life I walked on the demonic path, I am willing to discard my own life. What else can I not discard?"
+            },
+            {
+              "source_lines": [
+                214,
+                216
+              ],
+              "text": "He had no interest in even the position of Shang clan leader, let alone external elder. All these roles, though glorious, were chains of fame and wealth. Pitiful — among those living in the mortal realm, who knew how many people were bound by these chains?"
+            }
+          ]
+        },
+        {
+          "id": "a-pawn",
+          "title": "A pawn worth keeping",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The system offers a place to someone powerful people find useful. That person gains room to climb and also runs the risk of being discarded.",
+          "passages": [
+            {
+              "source_lines": [
+                40,
+                42
+              ],
+              "text": "Inside the system, one is a pawn. You first have to be a proper pawn for others to use you willingly. After they trust and use you, you have the chance to climb upwards, and even during that process, you have to be careful not to become a discarded pawn."
+            }
+          ]
+        },
+        {
+          "id": "gifts-and-rules",
+          "title": "What a clan’s gifts cost",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A clan distributes resources and asks for loyalty in return. Its rules protect the people at the top and also limit what those people can do to one another.",
+          "passages": [
+            {
+              "source_lines": [
+                128,
+                128
+              ],
+              "text": "Although there is the clan system, but what is a system? Hehe, a system is just a tool to maintain the interests of those in power. On one hand it governs and divides the interest of the lower levels, but it is also the rules that contain the higher-ups as they compete against each other"
+            },
+            {
+              "source_lines": [
+                131,
+                131
+              ],
+              "text": "Even those kids with golden spoons also cannot freely enjoy the privileges. By receiving the family’s nurturing, they needed to have the resolve to sacrifice."
+            },
+            {
+              "source_lines": [
+                166,
+                167
+              ],
+              "text": "The rules of a system were meant to ensure the benefits of the higher-ups—despite many organizations advertising that they represented the interests of the majority, that was, for the most part, just a joke. So the higher your position, the more you had to follow the rules."
+            }
+          ]
+        },
+        {
+          "id": "the-throne",
+          "title": "Kinship at the throne",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A family tie carries little weight once the throne itself comes between relatives.",
+          "passages": [
+            {
+              "source_lines": [
+                172,
+                173
+              ],
+              "text": "The imperial family had no place for kinship. The emperor's throne held the greatest benefits; not even kinship could compete."
+            }
+          ]
+        },
+        {
+          "id": "old-and-new-rules",
+          "title": "Who writes the rules",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "These passages follow power one step further. Someone who understands an order can bend it or replace it with rules that better serve their interests.",
+          "passages": [
+            {
+              "source_lines": [
+                174,
+                175
+              ],
+              "text": "Being at this position, he had learned long ago: obeying the rules was not an ability; true ability lay in breaking the rules to gain benefits yet not receiving punishment. Those with true capabilities demolished the old order while establishing new rules and enjoying the benefits along the way."
+            },
+            {
+              "source_lines": [
+                275,
+                276
+              ],
+              "text": "Anyone in power must understand: rules, laws, friendship, and morals are all tools to extract benefits. Leniency and conscience, cruelty and hatred—they are all the same."
+            }
+          ]
+        },
+        {
+          "id": "reputation-as-a-bridge",
+          "title": "What a name can buy",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Praise has little value to Fang Yuan for its own sake. A name people recognize, though, can carry someone farther than an official token.",
+          "passages": [
+            {
+              "source_lines": [
+                93,
+                93
+              ],
+              "text": "The so-called reputation is merely a superficial carrot."
+            },
+            {
+              "source_lines": [
+                180,
+                181
+              ],
+              "text": "\"Reputation is a bridge, one that allows people to cross through the abyss. Reputation is a travel token, more important and precious than the purple thorn token, it allows one to move about with ease."
+            }
+          ]
+        },
+        {
+          "id": "might-and-mercy",
+          "title": "Who can afford a kindness",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "These passages ask why the same small kindness looks larger coming from a powerful person. Much of its effect comes from what that person could have done instead.",
+          "passages": [
+            {
+              "source_lines": [
+                75,
+                80
+              ],
+              "text": "Use might alongside mercy, this was the only way the top controlled its subordinates no matter in which world. Might was the foundation and under this might, any small kindness would be magnified by countless times. A benefit without might would only give a title of a good samaritan. But as time passed, people would no longer feel grateful for such kindness and it would instead result in greed and disaster."
+            },
+            {
+              "source_lines": [
+                81,
+                81
+              ],
+              "text": "Actually, not only authority, wealth and beauties were also derivatives of strength"
+            },
+            {
+              "source_lines": [
+                89,
+                90
+              ],
+              "text": "The weak should have the manners of the weak; they should either resign to their fate and act like slaves or try hard while keeping a low profile. The strong helped the weak only as a charity when they were in a good mood."
+            }
+          ]
+        },
+        {
+          "id": "refusing-to-be-trampled",
+          "title": "Two ways to avoid a boot",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A coarse joke offers two ways of avoiding a boot. One is to become formidable. The other is to become something nobody wants to step in.",
+          "passages": [
+            {
+              "source_lines": [
+                97,
+                99
+              ],
+              "text": "Not wanting to be trampled on, there are two ways. One is to become strong, strong until no one dares to step on you. Another is to turn into dog shit, something no one would want to step on."
+            }
+          ]
+        },
+        {
+          "id": "enduring-interests",
+          "title": "The length of an alliance",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A friendship or a feud may last only as long as the interests that hold it together.",
+          "passages": [
+            {
+              "source_lines": [
+                124,
+                124
+              ],
+              "text": "there are only eternal benefits; never eternal enemies or eternal friends."
+            }
+          ]
+        },
+        {
+          "id": "quiet-and-known",
+          "title": "When to let a name travel",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Fang Yuan sees a time to work quietly and a time to let his name travel ahead of him. The same reputation can be a burden early on and an advantage later.",
+          "passages": [
+            {
+              "source_lines": [
+                239,
+                244
+              ],
+              "text": "In Fang Yuan's view, at every stage there was an appropriate manner to developing oneself. When one was weak, they should keep a low profile and do things secretly, suffering patiently and growing stealthily. When they were strong, they should spread their name and strike when the timing was right, making others feel fear and terror. Sometimes, reputation was a much stronger weapon than strength."
+            }
+          ]
+        },
+        {
+          "id": "promise-and-ridicule",
+          "title": "What an onlooker can enforce",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The passage questions how much a broken promise costs a powerful person when public scorn is the only penalty.",
+          "passages": [
+            {
+              "source_lines": [
+                246,
+                250
+              ],
+              "text": "So what if he went back on the agreement? So what if he did not keep his promise? As long as one had enough strength, they could do whatever they liked. What could others' disdain and ridicule do? These powerless, hollow words only manifested the helplessness of the weak."
+            }
+          ]
+        },
+        {
+          "id": "habits-of-wealth",
+          "title": "What becomes hard to give up",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A taste for luxury can grow quickly. Returning to a simpler life can be much harder.",
+          "passages": [
+            {
+              "source_lines": [
+                168,
+                168
+              ],
+              "text": "it was easy for the frugal to become extravagant, but very difficult for the extravagant to become frugal."
+            }
+          ]
+        },
+        {
+          "id": "ability-to-let-go",
+          "title": "Letting go of beauty",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "These lines locate the capacity for achievement in a person's willingness to release what others are still trying to hold.",
+          "passages": [
+            {
+              "source_lines": [
+                144,
+                145
+              ],
+              "text": "Everyone loves beauty. However, achievements were not in the least relevant to fleshly beauty, only a temperament which could firmly let go was the foundation to a great success. In a word, being able to let go was the character of a great man!"
+            }
+          ]
+        },
+        {
+          "id": "notes-on-systems",
+          "title": "Rewards, weak positions, and rules",
+          "kind": "Reader’s notes",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The notes connect the rewards of belonging to a system with the rules a person accepts in return. They also ask when appearing weak might offer shelter.",
+          "passages": [
+            {
+              "source_lines": [
+                16,
+                16
+              ],
+              "text": "Non illusory- honour, fame"
+            },
+            {
+              "source_lines": [
+                20,
+                20
+              ],
+              "text": "Understand rule - use them"
+            },
+            {
+              "source_lines": [
+                33,
+                33
+              ],
+              "text": "If you follow a system for reward you also follow rules"
+            },
+            {
+              "source_lines": [
+                35,
+                35
+              ],
+              "text": "U yourself are a pawn"
+            },
+            {
+              "source_lines": [
+                39,
+                39
+              ],
+              "text": "Weakness is safety in society"
+            }
+          ]
+        },
+        {
+          "id": "a-large-aim-note",
+          "title": "A large ambition and an open hand",
+          "kind": "Reader’s notes",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The note links aiming high with the ability to be generous about smaller things and to let them go.",
+          "passages": [
+            {
+              "source_lines": [
+                14,
+                14
+              ],
+              "text": "lofty aspirations -> tolerant and generous attitude, the strength to give up and let go of things."
+            }
+          ]
+        },
+        {
+          "id": "resources-shorthand",
+          "title": "Resources and reputation",
+          "kind": "Unclear note",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                17,
+                17
+              ],
+              "text": "Carry and stink- everything is ultimately distribution of resources"
+            }
+          ]
+        }
+      ],
+      "selected_from": "the-elders-seat"
+    },
+    {
+      "id": "one-shadow",
+      "title": "One Shadow in the Snow",
+      "kind": "main",
+      "narration": "In one passage, people are islands. They drift close enough to call each other family, friends, even enemies. Then they part. On the snow, the traveler has only his shadow for company, and what he notices is how freely it moves.",
+      "selected_line": "White snow blankets the land as I travel alone through heaven and earth.",
+      "quote_position": "before_narration",
+      "entries": [
+        {
+          "id": "snow-and-shadow",
+          "title": "A solitary shadow",
+          "kind": "Verse",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The snow makes a single shadow easy to see. The traveler finds freedom in having only that shadow for company.",
+          "passages": [
+            {
+              "source_lines": [
+                94,
+                95
+              ],
+              "text": "White snow blankets the land as I travel alone through heaven and earth.\nAlone without any attachments, my solitary shadow travels freely.\""
+            }
+          ]
+        },
+        {
+          "id": "islands",
+          "title": "When islands touch",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The image of islands gives relationships both closeness and an end. For a time people meet and matter to each other, before their lives carry them apart.",
+          "passages": [
+            {
+              "source_lines": [
+                107,
+                111
+              ],
+              "text": "Humans are like isolated islands, floating in the sea of fate. Human encounters are like the collision of these loneliness islands, and once they touch, there would be an effect. Sometimes, the islands would stick together, in the name of 'interest', 'kinship', 'friendship', 'love' and 'hate'. But eventually, they would separate, walking towards the path of destruction. This is the truth behind life."
+            }
+          ]
+        },
+        {
+          "id": "kinship-and-ambition",
+          "title": "The ties people expect to form",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "One voice expects friendship and kinship to bind a young man to his community. Another asks how much room either tie should have in a life given over to ambition.",
+          "passages": [
+            {
+              "source_lines": [
+                30,
+                30
+              ],
+              "text": "As time passes, with interaction among the students, he is bound to have kinship, friendship and love as his restraints."
+            },
+            {
+              "source_lines": [
+                101,
+                101
+              ],
+              "text": "What kinship, friendship, love – these are but an ornament in life, how can they compare to a man’s great ambition?"
+            }
+          ]
+        },
+        {
+          "id": "judgment-and-self",
+          "title": "Other people's judgments",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Depending on other people's approval gives them a say over the direction of a life. These lines return the final decision to the person who must live it.",
+          "passages": [
+            {
+              "source_lines": [
+                70,
+                70
+              ],
+              "text": "Those who lived according to other’s point of view were really pitiful."
+            },
+            {
+              "source_lines": [
+                73,
+                73
+              ],
+              "text": "No matter which world, there was only one thing which one could truly rely on; that was oneself."
+            }
+          ]
+        },
+        {
+          "id": "open-sea",
+          "title": "Hair loose on the open sea",
+          "kind": "Poetic passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The speaker imagines letting down his hair and sailing into the waves. The open sea gives a shape to the freedom he wants.",
+          "passages": [
+            {
+              "source_lines": [
+                130,
+                130
+              ],
+              "text": "Being in the human world, many things are not up to me, why not just let down my hair and sail away to the seas? Sailing with the winds and breaking waves as I travel thirty thousand Li, that is the true demonic path I take"
+            }
+          ]
+        },
+        {
+          "id": "perfection",
+          "title": "No perfect love",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The observation is brief. Love and work both carry imperfections.",
+          "passages": [
+            {
+              "source_lines": [
+                117,
+                118
+              ],
+              "text": "there is no true perfection. There is no perfect love, no perfect work."
+            }
+          ]
+        },
+        {
+          "id": "a-shooting-star",
+          "title": "A gift that lasts",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Talent can flash across the sky and disappear. The passage asks what happens to it during long stretches of hardship and solitude.",
+          "passages": [
+            {
+              "source_lines": [
+                255,
+                256
+              ],
+              "text": "If a genius could put up with hardships and endure loneliness, they would definitely have great accomplishments in the future. A genius with a poor disposition could only be a shooting star, shining for only an instant."
+            }
+          ]
+        },
+        {
+          "id": "lady-zhang",
+          "title": "A word for Lady Zhang",
+          "kind": "Address",
+          "attribution": "Addressed to Lady Zhang. The speaker is unnamed in the paste.",
+          "chapter": null,
+          "spoken_summary": "A speaker addresses Lady Zhang with respect. Even on a difficult road, doing everything within her power can leave her at peace.",
+          "passages": [
+            {
+              "source_lines": [
+                151,
+                151
+              ],
+              "text": "Although you are a mortal, you have my respect. Lady Zhang, in life, there are many obstacles, sometimes the road might be very dirty and difficult, but as long as you do all that you can, you will have a peace of mind."
+            }
+          ]
+        },
+        {
+          "id": "a-droplet",
+          "title": "A droplet in a time of need",
+          "kind": "Sayings and observations",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A favor can matter most when it arrives in a hard season. The promise to return a droplet with a whole spring gives that debt a memorable scale.",
+          "passages": [
+            {
+              "source_lines": [
+                154,
+                154
+              ],
+              "text": "A droplet received in need will be repaid with a whole spring!"
+            },
+            {
+              "source_lines": [
+                155,
+                155
+              ],
+              "text": "As the saying goes, adding icing on the cake cannot compare to offering help in times of need ."
+            },
+            {
+              "source_lines": [
+                156,
+                156
+              ],
+              "text": "Troubled times and turbulence revealed people’s true colors."
+            }
+          ]
+        },
+        {
+          "id": "old-desires",
+          "title": "Five hundred years of desire",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Looking back across a previous life, the speaker describes having shed the desires that once tied him to the world.",
+          "passages": [
+            {
+              "source_lines": [
+                245,
+                245
+              ],
+              "text": "Hmph, in my five hundred years of past life, I had already eliminated my mortal desires."
+            }
+          ]
+        },
+        {
+          "id": "notes-on-detachment",
+          "title": "Feeling and restraint",
+          "kind": "Reader’s notes",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The notes describe someone who feels things, can conceal them, and gives other people's reactions little control over his choices.",
+          "passages": [
+            {
+              "source_lines": [
+                5,
+                5
+              ],
+              "text": "Has emotions but not swayed by them"
+            },
+            {
+              "source_lines": [
+                6,
+                6
+              ],
+              "text": "Not care about others"
+            },
+            {
+              "source_lines": [
+                19,
+                19
+              ],
+              "text": "Less responsive"
+            },
+            {
+              "source_lines": [
+                29,
+                29
+              ],
+              "text": "Antisocial and uncontrollable"
+            },
+            {
+              "source_lines": [
+                129,
+                129
+              ],
+              "text": "Conceal feelings very well"
+            }
+          ]
+        }
+      ],
+      "selected_from": "snow-and-shadow"
+    },
+    {
+      "id": "before-the-leap",
+      "title": "Before the Leap",
+      "kind": "main",
+      "narration": "Fang Yuan likes a fight he expects to win. He thinks through a loss while there is still time to change course. Every so often, waiting would cost him the only opening he has. That is when the careful man takes the gamble.",
+      "selected_line": "He was cautious by nature and always considered failure first.",
+      "quote_position": "before_narration",
+      "entries": [
+        {
+          "id": "caution-and-risk",
+          "title": "A fighter who expects to win",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Fang Yuan prefers favorable odds and can appreciate a peaceful life. He takes a serious risk when the chance is valuable enough to justify it.",
+          "passages": [
+            {
+              "source_lines": [
+                60,
+                61
+              ],
+              "text": "He loved fighting assured battles. Only when he has no choice would he engage in a risky fight."
+            },
+            {
+              "source_lines": [
+                158,
+                158
+              ],
+              "text": "He was cautious by nature and always considered failure first."
+            },
+            {
+              "source_lines": [
+                278,
+                278
+              ],
+              "text": "Fang Yuan was a risk-taker who made profitable gambles and often struggled at death's door, but that did not mean he rejected a peaceful, stable life."
+            }
+          ]
+        },
+        {
+          "id": "small-details",
+          "title": "What impatience costs",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A small detail can decide a contest. Impatience can spoil the work that made a favorable outcome possible.",
+          "passages": [
+            {
+              "source_lines": [
+                38,
+                38
+              ],
+              "text": "Fine details often decided in one’s victory or defeat."
+            },
+            {
+              "source_lines": [
+                74,
+                74
+              ],
+              "text": "A little impatience can spoil great plans."
+            }
+          ]
+        },
+        {
+          "id": "a-problem-deferred",
+          "title": "Trouble left for later",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Plans frequently go wrong. Leaving a problem untouched to avoid immediate trouble may let it grow.",
+          "passages": [
+            {
+              "source_lines": [
+                51,
+                51
+              ],
+              "text": "In a person’s life, those who did not actively resolve problems due to fearing trouble, would always face a dangerous predicament at the end."
+            },
+            {
+              "source_lines": [
+                96,
+                96
+              ],
+              "text": "Nine out of ten things in this world will not go according to plan."
+            }
+          ]
+        },
+        {
+          "id": "effort-and-chance",
+          "title": "A chance still open",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Hard work can leave someone empty-handed. Walking past an opening settles the outcome before the attempt has even begun.",
+          "passages": [
+            {
+              "source_lines": [
+                83,
+                86
+              ],
+              "text": "This is life after all, hard work does not mean results, nor success. But if one does not work hard, they are destined to fail. Some chances are just in front of you, only that people choose to give it up. I still have a chance!\""
+            },
+            {
+              "source_lines": [
+                169,
+                171
+              ],
+              "text": "The larger the risk, the greater the benefits. There was no free lunch in this world. Effort might not always reap reward, but to gain reward, one had to invest first"
+            }
+          ]
+        },
+        {
+          "id": "luck-and-control",
+          "title": "The part chance keeps",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Uncertainty can make the world interesting. Fang Yuan still dislikes relying on luck, because it is the one part of a plan he cannot bring under his control.",
+          "passages": [
+            {
+              "source_lines": [
+                26,
+                26
+              ],
+              "text": "“The world is hard to predict, but it is precisely this that makes it interesting.”"
+            },
+            {
+              "source_lines": [
+                135,
+                135
+              ],
+              "text": "Plans are made by men, but success is decided by the heavens, we have insufficient strength, thus we can only rely on luck for some things."
+            },
+            {
+              "source_lines": [
+                146,
+                148
+              ],
+              "text": "However, he had never liked to rely on luck. This didn’t mean he was born a jinx or his luck was bad all the time. Fang Yuan’s luck was the same as ordinary people; sometimes good, sometimes bad. Why he didn’t like it was because it was a factor which he couldn’t control. He was a person who strongly desired being in control; he liked to control the situation, control others and naturally control himself."
+            }
+          ]
+        },
+        {
+          "id": "the-stake",
+          "title": "What is worth staking",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "An exceptional opportunity can justify an exceptional stake. Even an Immortal Gu, though, can be worth less to Fang Yuan than the life he would risk to obtain it.",
+          "passages": [
+            {
+              "source_lines": [
+                88,
+                88
+              ],
+              "text": "If you choose to take a risk, you need to be willing to risk your life!\""
+            },
+            {
+              "source_lines": [
+                103,
+                103
+              ],
+              "text": "No matter which world, how could one gain anything without paying a price?\""
+            },
+            {
+              "source_lines": [
+                263,
+                267
+              ],
+              "text": "Only an overwhelming benefit can cause me to go forward relentlessly. Fortune and risks come together. Why should I go slow and steady to build my foundation? I want to ascend to heaven in one step But life was a gamble—if one did not gamble when they had the chance, when would they succeed?"
+            },
+            {
+              "source_lines": [
+                280,
+                280
+              ],
+              "text": "Compared to the Immortal Gu, he felt his own life was more precious."
+            }
+          ]
+        },
+        {
+          "id": "foreknowledge",
+          "title": "Courage before foreknowledge",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The speaker remembers having faced the future once without knowing it. That memory gives him a reason to move again.",
+          "passages": [
+            {
+              "source_lines": [
+                54,
+                55
+              ],
+              "text": "In my past life I knew nothing about the future, does that mean that in my current life I lack courage? Hehe, even if the world is full of thorns, I will cut through all the thorns in my way and pave out a blood-filled path myself!\""
+            }
+          ]
+        },
+        {
+          "id": "ten-ahead",
+          "title": "Ten steps ahead",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The strategist in these lines can plan many moves ahead and can also walk away from a problem he cannot solve.",
+          "passages": [
+            {
+              "source_lines": [
+                178,
+                179
+              ],
+              "text": "He was not someone who would waste time on an unsolvable problem. He had always been the type to walk one step and plan ten ahead, and he was extremely confident."
+            }
+          ]
+        },
+        {
+          "id": "time-to-act",
+          "title": "The instant after the decision",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Once the decision has been made, further hesitation carries its own risk.",
+          "passages": [
+            {
+              "source_lines": [
+                251,
+                252
+              ],
+              "text": "At this time, hesitation was the biggest taboo. Once he had made up his mind, he would charge ahead fearlessly."
+            }
+          ]
+        },
+        {
+          "id": "notes-on-method",
+          "title": "The habits behind a decision",
+          "kind": "Reader’s notes",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The notes describe a long view, attention to detail, and a quick decision after the thinking is done. Their shorthand about gambling sits beside passages where Fang Yuan does take a calculated gamble.",
+          "passages": [
+            {
+              "source_lines": [
+                8,
+                8
+              ],
+              "text": "Take risks but not gamble"
+            },
+            {
+              "source_lines": [
+                9,
+                9
+              ],
+              "text": "Calm, persistent and practical"
+            },
+            {
+              "source_lines": [
+                10,
+                10
+              ],
+              "text": "Long term thinker"
+            },
+            {
+              "source_lines": [
+                11,
+                11
+              ],
+              "text": "Lucky"
+            },
+            {
+              "source_lines": [
+                21,
+                21
+              ],
+              "text": "Experience deep and varied"
+            },
+            {
+              "source_lines": [
+                23,
+                23
+              ],
+              "text": "Use strength n weakness. Cunning and madness"
+            },
+            {
+              "source_lines": [
+                24,
+                24
+              ],
+              "text": "Meticulous n precise"
+            },
+            {
+              "source_lines": [
+                25,
+                25
+              ],
+              "text": "Fast decision making"
+            },
+            {
+              "source_lines": [
+                31,
+                31
+              ],
+              "text": "Strength is weakness"
+            },
+            {
+              "source_lines": [
+                32,
+                32
+              ],
+              "text": "Cautious and untrusting"
+            },
+            {
+              "source_lines": [
+                52,
+                52
+              ],
+              "text": "Don’t fight for little rewards"
+            },
+            {
+              "source_lines": [
+                106,
+                106
+              ],
+              "text": "Close to perverted cautiousness"
+            }
+          ]
+        }
+      ],
+      "selected_from": "caution-and-risk"
+    },
+    {
+      "id": "price-of-a-life",
+      "title": "The Price of a Life",
+      "kind": "main",
+      "narration": "Fang Yuan accepts that someone may one day kill him. Elsewhere, a young girl dies in front of him, and his heart is unmoved. He gets to choose what he would give for his ambition. She gets no such choice.",
+      "selected_line": "Those who kill, are bound to get killed.",
+      "quote_position": "before_narration",
+      "entries": [
+        {
+          "id": "a-life-for-a-life",
+          "title": "The same risk for himself",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Fang Yuan accepts that the danger he brings to others can come back to him. To his mind, that possibility was part of the choice from the beginning.",
+          "passages": [
+            {
+              "source_lines": [
+                56,
+                59
+              ],
+              "text": "Those who kill, are bound to get killed. Since he committed murder, he should be mentally prepared to get killed. If he was killed like that, then he would die like that, it was nothing much, and definitely no regrets. This was the path he chose. This point, Fang Yuan had great resolve already.This is the resolution of the demonic way!"
+            }
+          ]
+        },
+        {
+          "id": "a-girls-death",
+          "title": "The girl who dies",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A girl dies as Fang Yuan watches. The passage explains his calm through detachment and his belief that all lives are equal. The cost to her gives that belief a much colder sound.",
+          "passages": [
+            {
+              "source_lines": [
+                120,
+                123
+              ],
+              "text": "But right now, Fang Yuan was the one standing here. Seeing the young girl’s tragic and violent death, his heart was unmoved. This was not because of his numbness to death, but he had gone beyond the superficial, having no obsessions. Without a sense of self, without a sense of person; to be detached of all living things, detached of the sense of time… Seeing all living things as equal, the world is equal."
+            }
+          ]
+        },
+        {
+          "id": "innocence-and-the-food-chain",
+          "title": "Who can claim innocence?",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A person eats a pig. A fish eats a shrimp. The speaker uses that chain to ask how any living thing could call itself innocent.",
+          "passages": [
+            {
+              "source_lines": [
+                43,
+                44
+              ],
+              "text": "Life and death is nature's law. All living beings are equal, and everyone has their right to survive and be killed."
+            },
+            {
+              "source_lines": [
+                47,
+                50
+              ],
+              "text": "No matter which world, as long as one lives in this world, they would be intertwined in karma, how can anyone be innocent? Humans slaughter pigs, aren't the pigs innocent? Big fish eats small fish, and small fish eats shrimps, in nature there is only the food chain, there is no innocence. In this world, anybody can live, anybody can die, but nobody is innocent!"
+            }
+          ]
+        },
+        {
+          "id": "what-is-demonic",
+          "title": "What the collection calls demonic",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "These descriptions link the demonic path with solitude, indifference to custom, and a disregard for the lives of others.",
+          "passages": [
+            {
+              "source_lines": [
+                82,
+                82
+              ],
+              "text": "This indifference was like arrogance towards reality, the disdain towards people of the world, the trampling of life, and the abandonment of rules!"
+            },
+            {
+              "source_lines": [
+                114,
+                116
+              ],
+              "text": "What is a demon? Abandoning the worldly customs, treating the people of this world with indifference. Engulfed by loneliness, and despising relationships!"
+            },
+            {
+              "source_lines": [
+                133,
+                133
+              ],
+              "text": "Demons are crazy, impervious to reason, adamantly walking on their own path."
+            }
+          ]
+        },
+        {
+          "id": "severity",
+          "title": "What he demands of himself",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The line asks what happens when a person turns the severity they show others on themselves.",
+          "passages": [
+            {
+              "source_lines": [
+                68,
+                68
+              ],
+              "text": "Being ruthless to others, that is easy, but being ruthless to yourself, that is hard."
+            }
+          ]
+        },
+        {
+          "id": "justice-and-buddha",
+          "title": "A question put to Buddha",
+          "kind": "Verse",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "People who build bridges suffer while people who harm others prosper. The speaker brings the injustice to Buddha and gets an answer as bleak as the question.",
+          "passages": [
+            {
+              "source_lines": [
+                152,
+                152
+              ],
+              "text": "Obeying the law and living in constant worry, bandits live in pleasure every night; those who harm others to benefit themselves ride horses, while those were righteous and fair starve in hunger. Those who build bridges and repair roads go blind, while those who murder and cause arson have many offsprings. When I died, I asked Buddha, Buddha said: There was nothing I could do!"
+            }
+          ]
+        },
+        {
+          "id": "cries-and-force",
+          "title": "The cries around a display of force",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Strategy gives way to a noisy display of force. The repeated cries convey what the scene sounds like to someone caught in it.",
+          "passages": [
+            {
+              "source_lines": [
+                157,
+                157
+              ],
+              "text": "In this cold world, the only thing that matters is strength!\""
+            },
+            {
+              "source_lines": [
+                193,
+                202
+              ],
+              "text": "Demons are cunning, but they are even more tyrannical. Sweeping heaven and earth, engulfing mountains and rivers, blood splashing across the world—absolute strength prevails over all schemes. You are fierce, I am fiercer. You are unreasonable, I am more unreasonable. Demon! Demon! Demon! Kill! Kill! Kill!"
+            }
+          ]
+        },
+        {
+          "id": "tools-and-bodies",
+          "title": "Who pays for the ascent",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The language of a climb turns other lives into footing. The speaker is willing to treat even justice and kindness as things to spend.",
+          "passages": [
+            {
+              "source_lines": [
+                100,
+                100
+              ],
+              "text": "I would rather let the world down, than be let down by the world!!!"
+            },
+            {
+              "source_lines": [
+                229,
+                230
+              ],
+              "text": "Winner takes all, stepping on others' corpses to climb higher, rising to the apex. Only I can let the world down; whatever justice and integrity, fame, fortune and beauty, hatred and kindness — they are not obstacles but merely tools to use."
+            }
+          ]
+        },
+        {
+          "id": "a-dangerous-resemblance",
+          "title": "Recognizing a dangerous likeness",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Two people recognize their own distrust and thirst for power in each other. The resemblance makes each of them feel less safe.",
+          "passages": [
+            {
+              "source_lines": [
+                160,
+                164
+              ],
+              "text": "They were very similar, looking at the world with disdain, strong-willed individuals with an extreme thirst for power, trusting only themselves. From others' perspectives, they were accursed demons, scum that harmed society—their death would benefit the world. But because they were so similar, the two could feel each other's danger."
+            }
+          ]
+        },
+        {
+          "id": "suspicion-and-deceit",
+          "title": "Suspicion and deceit",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The passages describe a character's suspicion of what people hide, even in an account that contains some truth.",
+          "passages": [
+            {
+              "source_lines": [
+                34,
+                34
+              ],
+              "text": "A smart way to lie, is to have truth and lies, some truth in his lies, and some lies in his truth."
+            },
+            {
+              "source_lines": [
+                87,
+                87
+              ],
+              "text": "Never underestimate the dark side in everyone."
+            }
+          ]
+        },
+        {
+          "id": "fear-and-reputation",
+          "title": "Who frightens whom",
+          "kind": "Saying",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The saying imagines fear passing from a fierce person to an unreasonable one, and finally to someone willing to face death.",
+          "passages": [
+            {
+              "source_lines": [
+                253,
+                254
+              ],
+              "text": "Fierce people fear unreasonable people, and unreasonable people fear those who do not care about death"
+            }
+          ]
+        },
+        {
+          "id": "aura-fragment",
+          "title": "An unfinished description of the demonic path",
+          "kind": "Fragment",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                237,
+                237
+              ],
+              "text": "This was the aura of the demonic path—a killing intent as sharp as a knife, a crazed will to destroy the world, an arrogance that looked down on the world, a ruthlessness that trampled on all living things—"
+            }
+          ]
+        },
+        {
+          "id": "notes-on-ruthlessness",
+          "title": "Character notes on ruthlessness",
+          "kind": "Reader’s notes",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The notes set arrogance and ruthlessness beside the pleasure some people take in a hero's fall.",
+          "passages": [
+            {
+              "source_lines": [
+                12,
+                12
+              ],
+              "text": "Arrogant"
+            },
+            {
+              "source_lines": [
+                45,
+                45
+              ],
+              "text": "Ruthless"
+            },
+            {
+              "source_lines": [
+                46,
+                46
+              ],
+              "text": "Every method may be used even violence theft"
+            },
+            {
+              "source_lines": [
+                67,
+                67
+              ],
+              "text": "Happiness of seeing a hero fall"
+            }
+          ]
+        }
+      ],
+      "selected_from": "a-life-for-a-life"
+    },
+    {
+      "id": "firewood",
+      "title": "Firewood",
+      "kind": "main",
+      "narration": "Bai Ning Bing wants victory too. The difference shows up when the odds collapse. Fang Yuan can see how little chance he has and still give the next move his full attention. Even a defeat gives him something to feed the fire.",
+      "selected_line": "Bai Ning Bing had a heart to pursue victory, but Fang Yuan had a heart of absolute victory.",
+      "quote_position": "before_narration",
+      "entries": [
+        {
+          "id": "two-hearts",
+          "title": "Two attitudes toward victory",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The narration sets Bai Ning Bing and Fang Yuan side by side. Wanting to win is familiar to both. Fang Yuan carries the demand for victory even into a situation that could kill him.",
+          "passages": [
+            {
+              "source_lines": [
+                231,
+                233
+              ],
+              "text": "This was the difference between Fang Yuan and Bai Ning Bing. Bai Ning Bing had a heart to pursue victory, but Fang Yuan had a heart of absolute victory. Nothing can stop me — not even death will subdue my demonic heart."
+            }
+          ]
+        },
+        {
+          "id": "setbacks-as-firewood",
+          "title": "Setbacks as firewood",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A setback becomes a piece of fuel. The next fire burns with the remains of what went wrong.",
+          "passages": [
+            {
+              "source_lines": [
+                190,
+                192
+              ],
+              "text": "If stubbornness is demonic, then Fang Yuan was a demon among demons. No matter how many times he died, it did not influence his resolve. No matter what setbacks he faced, they only became firewood that allowed the demonic ambitions in his heart to burn even more brightly."
+            }
+          ]
+        },
+        {
+          "id": "the-moment-of-commitment",
+          "title": "The demand to win",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Fang Yuan can recognize that he has almost no chance and still commit himself fully. The absolute thing here is the demand he makes of himself.",
+          "passages": [
+            {
+              "source_lines": [
+                218,
+                228
+              ],
+              "text": "This was not overconfidence, nor pride, nor arrogance — it was an attitude. A demonic heart. Cannot lose, cannot fall, must win — must win at all cost. Even with less than a ten percent chance of winning, even with no chance at all, he had to maintain an attitude of absolute victory. For a demonic Gu Master, failure leads to disaster. Thus he had to succeed, winning every time — there was no. \"if,\" no. \"what if.\""
+            }
+          ]
+        },
+        {
+          "id": "pain-in-a-fight",
+          "title": "Pain in the middle of a fight",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Pain enters the scene almost as a question. His answer is to focus more fiercely on the fight already in front of him.",
+          "passages": [
+            {
+              "source_lines": [
+                234,
+                236
+              ],
+              "text": "He had a steel willpower; what was this little bit of pain? What was this little bit of injuries? His battle intent rose with the pain like burning fire."
+            }
+          ]
+        },
+        {
+          "id": "hardship-and-sight",
+          "title": "What hardship can show",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "In these passages, pain makes things visible that comfort allows a person to overlook.",
+          "passages": [
+            {
+              "source_lines": [
+                65,
+                66
+              ],
+              "text": "Some people say, difficulties in life was wealth just like gold. Happiness cannot teach a person life’s true meaning, while only pain and suffering can."
+            },
+            {
+              "source_lines": [
+                153,
+                153
+              ],
+              "text": "Only through pain can one learn about the truth!"
+            },
+            {
+              "source_lines": [
+                203,
+                203
+              ],
+              "text": "Because hardships strengthen resolve, the strong-minded will not be lured by worldly affairs."
+            }
+          ]
+        },
+        {
+          "id": "the-opponent-within",
+          "title": "The opponent within",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The most difficult resistance can come from a person's own fear, impatience, or loss of nerve.",
+          "passages": [
+            {
+              "source_lines": [
+                27,
+                27
+              ],
+              "text": "At times, what defeats a person is not a strong enemy but one’s own heart."
+            },
+            {
+              "source_lines": [
+                102,
+                102
+              ],
+              "text": "What truly stalls a person’s success is not talent, but mindset."
+            },
+            {
+              "source_lines": [
+                165,
+                165
+              ],
+              "text": "The most difficult enemy to deal with was often oneself."
+            }
+          ]
+        },
+        {
+          "id": "shame-and-survival",
+          "title": "Living through humiliation",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The line sees courage in someone prepared to survive embarrassment for the sake of a longer ambition.",
+          "passages": [
+            {
+              "source_lines": [
+                62,
+                62
+              ],
+              "text": "Surviving shamelessly for their ambitions, those are true brave warriors!"
+            }
+          ]
+        },
+        {
+          "id": "heroes-and-schemers",
+          "title": "What makes a hero",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Desperation can produce the figure people later call a hero. Shang Yan Fei complicates the word because calculation and ambition belong to him, too.",
+          "passages": [
+            {
+              "source_lines": [
+                176,
+                177
+              ],
+              "text": "Heroes often met despair—not because the fate of heroes was full of calamities, but because only despair and desperation could create heroes. Shang Yan Fei could be called a hero, but he was more of a schemer, an ambitious person"
+            }
+          ]
+        },
+        {
+          "id": "grass-and-mountains",
+          "title": "Grass underfoot, mountains ahead",
+          "kind": "Verse",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The verse begins at the speaker's feet. The view widens from grass to mountains, seas, and finally the sky.",
+          "passages": [
+            {
+              "source_lines": [
+                204,
+                208
+              ],
+              "text": "Today I step on grass; later I shall step on mountains and rivers!\nFrom today, I will walk on the path of supremacy!\nSweep the earth and laugh at the world.\nTread the green mountains; step on the blue seas; bind the blue dragon; assault the sky!\nBath in difficulties and sharpen the demonic soul; lift the flag and sing in triumph; defy heaven, defy fate, defy the universe!\""
+            }
+          ]
+        },
+        {
+          "id": "the-world-against-him",
+          "title": "When the world turns against a goal",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The speaker looks at the danger in front of him and measures it against an ambition he still claims as his own.",
+          "passages": [
+            {
+              "source_lines": [
+                209,
+                209
+              ],
+              "text": "Among them, there was a type of man who, once he has a clear goal and ambition, cannot be stopped even if the whole world turns against him."
+            },
+            {
+              "source_lines": [
+                210,
+                212
+              ],
+              "text": "Just this level of risk and difficulty—what are they? How can they stop my advancement? In this world, nobody is capable of ending my ambitions!"
+            }
+          ]
+        },
+        {
+          "id": "start-again",
+          "title": "After failure",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Failure touches even the figures remembered in legend. The final line imagines starting again.",
+          "passages": [
+            {
+              "source_lines": [
+                270,
+                272
+              ],
+              "text": "Who would not experience failure? Verdant Sun died regretfully. Start over again and proclaim oneself as King."
+            }
+          ]
+        },
+        {
+          "id": "notes-on-will",
+          "title": "A will that recovers",
+          "kind": "Reader’s notes",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "In the notes, keeping hope and recovering quickly sit beside the image of a will like steel.",
+          "passages": [
+            {
+              "source_lines": [
+                3,
+                3
+              ],
+              "text": "keep hope"
+            },
+            {
+              "source_lines": [
+                4,
+                4
+              ],
+              "text": "Will like steel"
+            },
+            {
+              "source_lines": [
+                13,
+                13
+              ],
+              "text": "Courageous"
+            },
+            {
+              "source_lines": [
+                22,
+                22
+              ],
+              "text": "Subconscious restrictions not physical"
+            },
+            {
+              "source_lines": [
+                53,
+                53
+              ],
+              "text": "Quick to recover"
+            }
+          ]
+        }
+      ],
+      "selected_from": "two-hearts"
+    },
+    {
+      "id": "moon-in-the-water",
+      "title": "The Moon in the Water",
+      "kind": "main",
+      "narration": "Bai Ning Bing imagines ashes blowing back to earth and the moon still shining on water. Elsewhere, a voice longs to become the moon itself. A reflection can give you a moment of beauty. How long do you get to stand there looking?",
+      "selected_line": "Without eternal life, even the most beautiful thing is but the reflection of the moon in the water.",
+      "quote_position": "before_narration",
+      "entries": [
+        {
+          "id": "water-moon",
+          "title": "A moment of reflected beauty",
+          "kind": "Collected passage",
+          "attribution": "Speaker unmarked. The preceding lines name Desolate Ancient Moon in a different address.",
+          "chapter": null,
+          "spoken_summary": "A reflection can be beautiful for the second it lasts. To the speaker, its very brevity raises the question of eternal life.",
+          "passages": [
+            {
+              "source_lines": [
+                417,
+                418
+              ],
+              "text": "Without eternal life, even the most beautiful thing is but the reflection of the moon in the water. The value of their existence is merely that one second of elegance."
+            }
+          ]
+        },
+        {
+          "id": "bai-poem",
+          "title": "Bai Ning Bing's moonlit verse",
+          "kind": "Verse",
+          "attribution": "Recited by Bai Ning Bing.",
+          "chapter": null,
+          "spoken_summary": "Bai Ning Bing looks from the far ends of the world to a reflection on water, imagining ashes returning to the earth.",
+          "passages": [
+            {
+              "source_lines": [
+                312,
+                312
+              ],
+              "text": "Bai: Infinite brilliance in the mortal realm, to the ends of the world the skies and seas stretch beyond. As the winds blow my ashes back to the earth, it is incomparable to the shining moon in the reflection of the water!” Bai Ning Bing recited a poem with a faint smile."
+            }
+          ]
+        },
+        {
+          "id": "the-real-moon",
+          "title": "The wish to become the moon",
+          "kind": "Poetic passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The speaker imagines rising above mountains and seas as the moon, moving through darkness beyond an ordinary human lifetime.",
+          "passages": [
+            {
+              "source_lines": [
+                37,
+                37
+              ],
+              "text": "\"In this life I hope to become the real moon, rising above the mountains and heavens, toying with the clouds and seas, following the ancient times and walk in the darkness above the various heavens.\""
+            }
+          ]
+        },
+        {
+          "id": "summer-and-autumn",
+          "title": "Summer flowers and autumn leaves",
+          "kind": "Verse",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Summer flowers give life its fullness. Autumn leaves give death a quieter shape.",
+          "passages": [
+            {
+              "source_lines": [
+                63,
+                64
+              ],
+              "text": "Life, is splendid just like the flowers of summer.\nDeath, is as delicate as the leaves of autumn,"
+            }
+          ]
+        },
+        {
+          "id": "winter-and-spring",
+          "title": "A blade on a frosty night",
+          "kind": "Verse",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A cold blade and the prospect of spring occupy the same winter night.",
+          "passages": [
+            {
+              "source_lines": [
+                104,
+                105
+              ],
+              "text": "Moon like the frost-filled night, the dagger shines with a cold light.\nIf not for the harshness of the winter, how could we look forward to spring!\""
+            }
+          ]
+        },
+        {
+          "id": "beauty-and-bones",
+          "title": "Beauty and what remains",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Beauty is measured first by appearance, then by temperament, then against what remains of any mortal body.",
+          "passages": [
+            {
+              "source_lines": [
+                149,
+                150
+              ],
+              "text": "If a woman has fine appearance, they can only be considered to be good-looking, just like common beverages. Only with disposition, can they be called beautiful, like well-aged liquor. no matter how beautiful and what disposition one had, if you cut open their skin and flesh, they were all skeletons."
+            },
+            {
+              "source_lines": [
+                279,
+                279
+              ],
+              "text": "The so-called beauty and ugliness are superficial, weak things."
+            }
+          ]
+        },
+        {
+          "id": "autumn-sky",
+          "title": "Life under the autumn sky",
+          "kind": "Verse",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Barges race, hawks spread their wings, and fish move below the surface. The verse ends by asking who could rule the fate of a world this alive.",
+          "passages": [
+            {
+              "source_lines": [
+                258,
+                258
+              ],
+              "text": "Viewing thousands of mountains in deep crimson Layers of trees dyed red On the limpid blue water Hundreds of barges race against currents Hawks spread their wings in the vast sky Fish swim freely under deep water All living things vie for freedom under the autumn sky Pondering over the immensity of the universe I ask this boundless and misty earth Who rules the fate of this world?\""
+            }
+          ]
+        },
+        {
+          "id": "no-eternal-main-character",
+          "title": "An indifferent sky",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Every living thing struggles for its chance. In a world that outlasts everyone, the central place in one story can belong to someone else in the next.",
+          "passages": [
+            {
+              "source_lines": [
+                91,
+                92
+              ],
+              "text": "In this world, not only humans but all living things are struggling to survive. This world is using life and death to unfold a brilliant stage!\""
+            },
+            {
+              "source_lines": [
+                257,
+                257
+              ],
+              "text": "In this world, everyone was a main character, but everyone was also a side character."
+            },
+            {
+              "source_lines": [
+                259,
+                262
+              ],
+              "text": "If heavens had emotions, it would grow old. The Great Dao is emotionless and impartial. Every living being has the chance to rise up; it depends on how one uses their opportunities and how one fights. In this world, no one is born to be a side character, and there is no one who is an eternal main character."
+            }
+          ]
+        },
+        {
+          "id": "mortal-and-immortal",
+          "title": "A mortal and an immortal kneel",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Fang Yuan imagines an immortal kneeling to him, then himself kneeling to a mortal. From the distance of a lifetime, neither gesture changes the fate they share.",
+          "passages": [
+            {
+              "source_lines": [
+                281,
+                284
+              ],
+              "text": "All living beings in this world were equal. There were none who were more valuable or noble than another. Wolves and men were both living beings. Whether one was noble or lowly—that was only a class system, and that system was based on strength"
+            },
+            {
+              "source_lines": [
+                285,
+                288
+              ],
+              "text": "Even if a rank nine Gu Immortal kowtowed to him, he would not feel any honor. If the roles were reversed, even if he had to beg and kneel to a mortal, he would not feel any humiliation. In his eyes, all beings that would eventually die were equal. The only difference was whether they died early or late."
+            }
+          ]
+        },
+        {
+          "id": "three-kings",
+          "title": "The three kings at rest",
+          "kind": "Poetic passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Three kings come to rest, and their titles give way to the passing wind.",
+          "passages": [
+            {
+              "source_lines": [
+                269,
+                269
+              ],
+              "text": "Since ancient times land immortal pass with the wind, today three kings return to eternal slumber."
+            }
+          ]
+        },
+        {
+          "id": "carp-and-wings",
+          "title": "A carp against the current",
+          "kind": "Poetic passages",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A lone carp climbs a waterfall. In the next image, a speaker spreads wings and imagines what a future flight might bring.",
+          "passages": [
+            {
+              "source_lines": [
+                273,
+                273
+              ],
+              "text": "The carp swims up the heavenly waterfall, travelling alone in the desolate lands and defying heaven."
+            },
+            {
+              "source_lines": [
+                274,
+                274
+              ],
+              "text": "Spreading my wings and flying away today, becoming an immortal and whipping the phoenix on another day"
+            }
+          ]
+        },
+        {
+          "id": "gold-and-time",
+          "title": "An inch of time",
+          "kind": "Saying",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Even a small measure of time cannot be bought back with gold.",
+          "passages": [
+            {
+              "source_lines": [
+                298,
+                298
+              ],
+              "text": "Inch of gold can’t buy inch of time"
+            }
+          ]
+        },
+        {
+          "id": "grass-in-the-rain",
+          "title": "Grass seen through rain",
+          "kind": "Verse",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "In fine rain, the grass shows its color from far away and seems to lose it as the viewer comes closer.",
+          "passages": [
+            {
+              "source_lines": [
+                302,
+                302
+              ],
+              "text": "The light rain from the sky is sleek and crisp, the color of grass is seen from afar but disappears when close."
+            }
+          ]
+        },
+        {
+          "id": "notes-on-poetry",
+          "title": "Mortality and a poet's temperament",
+          "kind": "Reader’s notes",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Alongside the harder character notes, the collector hears a poet with a melancholy streak.",
+          "passages": [
+            {
+              "source_lines": [
+                7,
+                7
+              ],
+              "text": "Not affected by my mortality"
+            },
+            {
+              "source_lines": [
+                15,
+                15
+              ],
+              "text": "Poet, melancholy"
+            }
+          ]
+        }
+      ],
+      "selected_from": "water-moon"
+    },
+    {
+      "id": "a-dream",
+      "title": "A Dream",
+      "kind": "main",
+      "narration": "For once, Fang Yuan sounds happy. He still has a mortal life, and every day he gives to the search is a day he cannot have back. He looks at the life he is spending and finds it beautiful.",
+      "selected_line": "The source of all his motivation was the simplest, most insatiable, most sneered at, and most incomprehensible thing—a dream.",
+      "quote_position": "after_narration",
+      "entries": [
+        {
+          "id": "the-life-he-has",
+          "title": "The life he already has",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Happiness arrives in the middle of the attempt. Fang Yuan looks at the life he is giving to his goal and already finds something beautiful in it.",
+          "passages": [
+            {
+              "source_lines": [
+                289,
+                289
+              ],
+              "text": "Suddenly he felt that his current life was so beautiful—giving everything to pursue the greatest goal, having no regrets."
+            }
+          ]
+        },
+        {
+          "id": "a-chance-to-try",
+          "title": "The chance to try",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "He is used to events going against his wishes. Making the attempt keeps a possibility alive.",
+          "passages": [
+            {
+              "source_lines": [
+                290,
+                291
+              ],
+              "text": "If one did not even try, it would be absolutely hopeless. Matters in this world rarely went according to one's wishes—he was used to that."
+            }
+          ]
+        },
+        {
+          "id": "a-hundred-years",
+          "title": "A hundred years in an instant",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A human lifetime feels as brief as a dream. The speaker still wants to live, yet can imagine reaching death with curiosity and without regret.",
+          "passages": [
+            {
+              "source_lines": [
+                125,
+                125
+              ],
+              "text": "Humans only live for a hundred years, it is as unreal as a dream that ends in an instant. What is the point of a person living in this world? No more than just being on a journey, and witnessing interesting things. Although I do not want to die, I do not fear death. I am already on my right path, I have no regrets even if I die"
+            }
+          ]
+        },
+        {
+          "id": "no-regrets-fragment",
+          "title": "A final comparison with Ge Yao",
+          "kind": "Collected passage",
+          "attribution": "Speaker and chapter unmarked. The mention of Ge Yao is retained from the end of the paste.",
+          "chapter": null,
+          "spoken_summary": "The speaker invokes Ge Yao's fate and says that even such an end would leave the choice of this road intact.",
+          "passages": [
+            {
+              "source_lines": [
+                419,
+                419
+              ],
+              "text": "Even if I die on the road while pursuing my goals, even if I die a million times worse than Ge Yao, I have absolutely no regrets.\""
+            }
+          ]
+        },
+        {
+          "id": "the-name-of-the-desire",
+          "title": "The name of the desire",
+          "kind": "Collected passage",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "After all the explanations of strength, calculation, and endurance, the narrator gives the desire behind them a small, ordinary name.",
+          "passages": [
+            {
+              "source_lines": [
+                292,
+                292
+              ],
+              "text": "The source of all his motivation was the simplest, most insatiable, most sneered at, and most incomprehensible thing—a dream."
+            }
+          ]
+        }
+      ],
+      "selected_from": "the-name-of-the-desire"
+    },
+    {
+      "id": "rules-and-regulations",
+      "title": "Rules and Regulations",
+      "kind": "interlude",
+      "narration": "In the notes on Ren Zu, Strength and Wisdom both reach their limits. A rule becomes useful once someone understands it. Each time they put it to use, it can bind them a little tighter. An elder in Fang Yuan’s clan might recognize the feeling.",
+      "pairs_with": "elders-seat",
+      "entries": [
+        {
+          "id": "strength-wisdom-hope",
+          "title": "Strength, Wisdom, and Hope",
+          "kind": "Reader’s notes on Ren Zu",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The notes follow Ren Zu through the limits of Strength and Wisdom. Hope still has a place when both have reached the end of what they can offer.",
+          "passages": [
+            {
+              "source_lines": [
+                318,
+                318
+              ],
+              "text": "strength then wisdom for predicament"
+            },
+            {
+              "source_lines": [
+                319,
+                319
+              ],
+              "text": "But hope in predicament"
+            },
+            {
+              "source_lines": [
+                320,
+                320
+              ],
+              "text": "Don’t give up hope"
+            },
+            {
+              "source_lines": [
+                326,
+                326
+              ],
+              "text": "Strength takes youth n comes before wisdom"
+            },
+            {
+              "source_lines": [
+                327,
+                327
+              ],
+              "text": "They both succumb to those better"
+            }
+          ]
+        },
+        {
+          "id": "knowing-the-rules",
+          "title": "The cost of using a rule",
+          "kind": "Reader’s notes on Ren Zu",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Understanding rules can make them usable. The notes also notice how using more of them draws a person further within their reach.",
+          "passages": [
+            {
+              "source_lines": [
+                322,
+                322
+              ],
+              "text": "Rule n regulations obey those who know, less ppl know the better can’t be opposed by strength wisdom or hope"
+            },
+            {
+              "source_lines": [
+                323,
+                323
+              ],
+              "text": "To know rules, u wander aimlessly"
+            },
+            {
+              "source_lines": [
+                324,
+                324
+              ],
+              "text": "More rule n regulationsu use the more it restrains you"
+            },
+            {
+              "source_lines": [
+                325,
+                325
+              ],
+              "text": "Rules n regulations bind initially but only wisdom n strength bi d permanent"
+            },
+            {
+              "source_lines": [
+                328,
+                328
+              ],
+              "text": "Wisdom helps escape rules n regulations after knowing but strength doesn’t"
+            }
+          ]
+        },
+        {
+          "id": "masks-of-the-heart",
+          "title": "Attitude as a mask",
+          "kind": "Reader’s notes on Ren Zu",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The notes put Attitude, belief, suspicion, and Hope around the same heart. A mask can tell the world something different from what the wearer feels.",
+          "passages": [
+            {
+              "source_lines": [
+                329,
+                329
+              ],
+              "text": "Even if wisdom escapes attitude and strenght are kept. Especially between belief, suspicion and attitude"
+            },
+            {
+              "source_lines": [
+                330,
+                330
+              ],
+              "text": "Attitude is mask of the heart. To someone with intentions or heart it is mask"
+            },
+            {
+              "source_lines": [
+                331,
+                331
+              ],
+              "text": "But attitude can’t be done if heart is given to hope"
+            },
+            {
+              "source_lines": [
+                332,
+                332
+              ],
+              "text": "Hope in heart doesn’t fear danger"
+            },
+            {
+              "source_lines": [
+                333,
+                333
+              ],
+              "text": "Attitude says it all"
+            },
+            {
+              "source_lines": [
+                334,
+                334
+              ],
+              "text": "Heart is everywhere nowhere"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-golden-bridge",
+      "title": "The Golden Bridge",
+      "kind": "interlude",
+      "narration": "Verdant Great Sun hears leaves rustling in a forest of bare branches. The trees are gossiping, and their secret leads him to Reputation Gu. His first shout raises a bridge too short to cross. A fart carries it all the way. A bad name, it turns out, can travel wonderfully far.",
+      "selected_line": "Reputation itself has no voice, but it can spread wide and create tremors.",
+      "quote_position": "before_narration",
+      "pairs_with": "elders-seat",
+      "entries": [
+        {
+          "id": "leafless-forest",
+          "title": "The Ordinary Abyss and a leafless forest",
+          "kind": "Ren Zu fable",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Trapped above the Ordinary Abyss, Verdant Great Sun searches for food among trees that rustle despite having no leaves.",
+          "passages": [
+            {
+              "source_lines": [
+                343,
+                352
+              ],
+              "text": "The abyss was filled with pale green spiral winds—this was the \"usual wind.\" The winds blew dark yellow dust into the air, the \"mortal dust.\" Verdant Great Sun's heart sank as he recognized the ordinary abyss. No living being had ever flown past it. He was trapped on the hill, unable to escape, and would eventually starve. Thankfully, a forest grew on the hill. Hungry, Verdant Great Sun entered it to find fruit. But the forest was strange: the black soil was like a swamp, smelling pungent, and the trees had no leaves—their branches looked like claws. Yet when the wind blew, he could hear the sound of leaves rustling. He couldn't find food, and fell into despair, knowing he would die soon. A few days later, he was too hungry to move. He leaned against a tree trunk and lay on the ground, eventually losing consciousness."
+            }
+          ]
+        },
+        {
+          "id": "trees-whisper",
+          "title": "What the trees let slip",
+          "kind": "Ren Zu fable",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "The trees think the starving traveler cannot hear them. Their gossip gives him the hiding place of Reputation Gu, a golden flower beneath a rock.",
+          "passages": [
+            {
+              "source_lines": [
+                353,
+                364
+              ],
+              "text": "In his slumber, he heard many voices speaking. \"Hey look, this person finally passed out.\" \"Mm, as I expected, he's finished.\" \"Actually, it is possible to leave the ordinary abyss, you just need the reputation Gu.\" \"Reputation Gu is at the center of the forest, hidden under a rock. Too bad he doesn't know, hahaha—\" \"Sshhh, speak softer, it will be bad if he hears us.\" \"It's okay, it's okay, he has fainted already. Before long, the black soil will bury him and turn him into nutrients for us trees.\" At this, Verdant Great Sun jolted awake. He realized that this forest was the Xi Yu forest, and the rustling he had thought was leaves was actually the whispering of the trees. Armed with the information, he walked to the center of the forest, lifted the rock, and obtained the reputation Gu."
+            },
+            {
+              "source_lines": [
+                366,
+                366
+              ],
+              "text": "The reputation Gu was like a chrysanthemum, its petals golden yellow, emitting a fragrance."
+            }
+          ]
+        },
+        {
+          "id": "short-bridge",
+          "title": "A fragrant bridge falls short",
+          "kind": "Ren Zu fable",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Reputation Gu promises a crossing. The first shout makes no sound, yet it shakes the abyss. A golden bridge appears and stops short of the far side.",
+          "passages": [
+            {
+              "source_lines": [
+                368,
+                380
+              ],
+              "text": "It said to him, \"Young man, thank you for lifting the rock and saving me. To repay you, I have decided to help you get across this ordinary abyss.\" The reputation Gu then told Verdant Great Sun how to use it. Overjoyed, he went to the edge of the ordinary abyss and placed the reputation Gu in his mouth, shouting as loud as he could. But no matter how loudly he shouted, there was no sound. However, the vibrations in the air caused the ordinary abyss to shake, and the commotion grew into an earthquake. The air was filled with a brilliant fragrance. Verdant Great Sun was not surprised, because the reputation Gu had told him: Reputation itself has no voice, but it can spread wide and create tremors. As he shouted, a golden bridge appeared in midair. But its length was limited—there was still a long distance to the other side. Verdant Great Sun was too hungry and too tired. After several tries, the effect diminished, and his chance of salvation seemed slim."
+            }
+          ]
+        },
+        {
+          "id": "last-breath",
+          "title": "The last breath crosses the abyss",
+          "kind": "Ren Zu fable",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Reputation Gu proposes an undignified use for the traveler's last breath. The stench succeeds where the fragrance failed, and Verdant Great Sun crosses the bridge alive.",
+          "passages": [
+            {
+              "source_lines": [
+                381,
+                397
+              ],
+              "text": "The reputation Gu sighed. \"Sigh, you have not eaten anything in a while. Even though you have a breath left in your stomach, it is too little. From your diaphragm, it has to go through your stomach, chest, throat, and finally your mouth. The journey is too long. We have to reduce it. Here, place me between your two buttcheeks.\" Verdant Great Sun did as instructed. The reputation Gu landed near his private part and turned into a chrysanthemum cave. \"Okay, you can start shouting again,\" the reputation Gu said. Verdant Great Sun forced that last breath out of his body through that hole. A loud fart sound erupted from him. In his daze, he heard a loud sound. The air was filled with an unimaginable stench, but the golden bridge became majestic and large, stretching over a thousand miles—reaching the other side. A shitty reputation, compared to a good one, is always easier to obtain and maintain. Verdant Great Sun quickly crossed the bridge, leaving the ordinary abyss and reaching the other side, saving his own life."
+            }
+          ]
+        },
+        {
+          "id": "wine-errand",
+          "title": "The wine errand",
+          "kind": "Unclear note",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                342,
+                342
+              ],
+              "text": "Verdant developer feeling and sought wisdom with persistence. Gave him a wine tasting errand Having known the joys of wine, I will not pass it on to those who are sober.” 4 directions? All tastes?"
+            }
+          ]
+        },
+        {
+          "id": "the-cauldron",
+          "title": "A separate escape from a cauldron",
+          "kind": "Fable fragment",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A separate fragment records Verdant Great Sun surviving a cauldron. It gives no further details of that escape.",
+          "passages": [
+            {
+              "source_lines": [
+                398,
+                398
+              ],
+              "text": "Verdant Great Sun escaped out of the cauldron and succeeded in surviving."
+            }
+          ]
+        }
+      ],
+      "selected_from": "short-bridge"
+    },
+    {
+      "id": "faiths-light",
+      "title": "The Light Ren Zu Could See",
+      "kind": "interlude",
+      "narration": "Ren Zu is blind, but he can still see the light of Faith Gu. He wants his eldest son back. Faith promises to stay with him for as long as he keeps looking. Here, someone keeps going because of the person he loves.",
+      "selected_line": "Ever since he became blind, faith Gu's light was the only light he could see.",
+      "quote_position": "before_narration",
+      "pairs_with": "one-shadow",
+      "entries": [
+        {
+          "id": "lonely-heart",
+          "title": "The heart of loneliness",
+          "kind": "Reader’s notes on Ren Zu",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A starry night, children who ease their parent's loneliness, and their eventual departure belong together in these notes. In the darkness that follows, faith becomes visible.",
+          "passages": [
+            {
+              "source_lines": [
+                335,
+                335
+              ],
+              "text": "Obtain heart of loneliness in one starry night"
+            },
+            {
+              "source_lines": [
+                336,
+                336
+              ],
+              "text": "We are truly the only humans"
+            },
+            {
+              "source_lines": [
+                337,
+                337
+              ],
+              "text": "Parents lose sight for children to see and children alleviate loneliness"
+            },
+            {
+              "source_lines": [
+                338,
+                338
+              ],
+              "text": "Verdant sun and desolate moon"
+            },
+            {
+              "source_lines": [
+                339,
+                339
+              ],
+              "text": "Children leave and in loneliness/darlness we find faith"
+            }
+          ]
+        },
+        {
+          "id": "faith-and-the-son",
+          "title": "A father's search",
+          "kind": "Ren Zu fable",
+          "attribution": "Faith Gu addresses Ren Zu.",
+          "chapter": null,
+          "spoken_summary": "Blind Ren Zu can see Faith Gu's light. It speaks to him about the son he hopes to recover and the decision that keeps its light with him.",
+          "passages": [
+            {
+              "source_lines": [
+                408,
+                412
+              ],
+              "text": "Ever since he became blind, faith Gu's light was the only light he could see. \"Oh Ren Zu, I can feel your determination in getting back your eldest son. I am willing to help you, but I urge you not to give up on this goal. Because when you give up, I will leave you for good,\" faith Gu said with concern."
+            }
+          ]
+        },
+        {
+          "id": "courage-and-hope",
+          "title": "Courage finds a companion",
+          "kind": "Ren Zu fable",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "When Ren Zu finds Courage Gu, the story names Hope Gu as its good companion.",
+          "passages": [
+            {
+              "source_lines": [
+                413,
+                414
+              ],
+              "text": "Ren Zu found courage Gu next. Courage Gu and hope Gu were good companions."
+            }
+          ]
+        },
+        {
+          "id": "ten-children",
+          "title": "The ten children and Derivation Gu",
+          "kind": "Collected plot note",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "Ren Zu sacrifices himself after gathering his ten children's bodies. They enter Derivation Gu, and when it bursts, mortal lives spread across the land.",
+          "passages": [
+            {
+              "source_lines": [
+                341,
+                341
+              ],
+              "text": "Ren Zu gathered the corpse of his ten children and sacrificed himself, all going into the stomach of the Derivation Gu. Derivation Gu’s stomach burst, exploding and countless life spreading across the land, creating the first batch of mortals."
+            }
+          ]
+        },
+        {
+          "id": "notes-on-longevity",
+          "title": "Longevity and the ten physiques",
+          "kind": "Reader’s notes on Ren Zu",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                321,
+                321
+              ],
+              "text": "Longevity is not seen in present only in past"
+            },
+            {
+              "source_lines": [
+                340,
+                340
+              ],
+              "text": "the ten extreme physiques"
+            }
+          ]
+        }
+      ],
+      "selected_from": "faith-and-the-son"
+    },
+    {
+      "id": "wings-in-sunlight",
+      "title": "Wings in Sunlight",
+      "kind": "interlude",
+      "narration": "Another pair of wings comes with a warning about lingering in sunlight. Up there, your sense of your own size can swell or shrink. It is easy to picture someone gaining height and losing sight of themselves at the same time.",
+      "selected_line": "The higher you fly, the harder you fall.",
+      "quote_position": "before_narration",
+      "pairs_with": "firewood",
+      "entries": [
+        {
+          "id": "wings-and-self",
+          "title": "The size of the self",
+          "kind": "Fable passage",
+          "attribution": "Speaker unmarked.",
+          "chapter": null,
+          "spoken_summary": "The wings give their bearer freedom of movement. Too long in sunlight can distort how the bearer sees themselves.",
+          "passages": [
+            {
+              "source_lines": [
+                403,
+                407
+              ],
+              "text": "Everyone has their own self-cognition. This pair of wings has a high degree of flexibility and freedom. But you must be careful: do not overly bask in sunlight, otherwise your sense of 'self' will either expand or shrink. Young man, you must remember my words. The higher you fly, the harder you fall.\""
+            }
+          ]
+        },
+        {
+          "id": "false-beauty",
+          "title": "Pain endured for appearances",
+          "kind": "Collected passage",
+          "attribution": "Speaker unmarked.",
+          "chapter": null,
+          "spoken_summary": "A voice in these pages looks at what people endure for beauty and wonders what other desires they have given up to do it.",
+          "passages": [
+            {
+              "source_lines": [
+                399,
+                402
+              ],
+              "text": "He replied in his mind with a cold smile. \"It is not me who is clever. It is the vanity in people that have turned them stupid. They often silently endure pain for false beauty, giving up the goals they should truly pursue.\""
+            }
+          ]
+        },
+        {
+          "id": "rockman",
+          "title": "Desolate Ancient Moon and the rockman",
+          "kind": "Dialogue fragment",
+          "attribution": "Desolate Ancient Moon addresses the rockman.",
+          "chapter": null,
+          "spoken_summary": "Desolate Ancient Moon addresses the rockman with pity. She also names the reason she was willing to kill him. He stood in the way of her ambition.",
+          "passages": [
+            {
+              "source_lines": [
+                415,
+                416
+              ],
+              "text": "Desolate Ancient Moon looked at him with pity, but her voice was tranquil: 'Rockman, I did not want to kill you. But you blocked my path to success"
+            }
+          ]
+        }
+      ],
+      "selected_from": "wings-and-self"
+    },
+    {
+      "id": "notebook",
+      "title": "In the Margins",
+      "kind": "notebook",
+      "narration": "Loose sayings, world details, and incomplete notes preserved for editing.",
+      "entries": [
+        {
+          "id": "fallen-tiger",
+          "title": "What a fallen tiger leaves",
+          "kind": "Saying",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "A fallen tiger can still frighten, and an old ship still contains usable metal. Ruin can leave a remnant of power.",
+          "passages": [
+            {
+              "source_lines": [
+                294,
+                294
+              ],
+              "text": "A fallen tiger still leaves behind threat; a festered ship still has three pounds of nails."
+            }
+          ]
+        },
+        {
+          "id": "paper-money",
+          "title": "The paper-money analogy",
+          "kind": "World detail",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": "This passage uses the example of wartime paper money to talk about rising prices.",
+          "passages": [
+            {
+              "source_lines": [
+                112,
+                113
+              ],
+              "text": "Like on Earth, when there’s a war, the government would print large amounts of paper money. Of course, that causes inflation and rising price levels."
+            }
+          ]
+        },
+        {
+          "id": "beast-counts",
+          "title": "Beast counts",
+          "kind": "World detail",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                306,
+                306
+              ],
+              "text": "Five tigers one lamassu, three hounds one molossus, ten wolves one lycan."
+            }
+          ]
+        },
+        {
+          "id": "gu-practice",
+          "title": "Gu practice and multitasking",
+          "kind": "Reader’s notes",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                71,
+                71
+              ],
+              "text": "Refine, nurture and use"
+            },
+            {
+              "source_lines": [
+                72,
+                72
+              ],
+              "text": "Multitasking"
+            }
+          ]
+        },
+        {
+          "id": "unclear-short-notes",
+          "title": "Short notes needing context",
+          "kind": "Unclear note",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                36,
+                36
+              ],
+              "text": "To convince people direct not persuade"
+            },
+            {
+              "source_lines": [
+                69,
+                69
+              ],
+              "text": "Necessity law"
+            }
+          ]
+        },
+        {
+          "id": "fear-and-impulse-fragment",
+          "title": "Fear and impulse",
+          "kind": "Fragment",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                28,
+                28
+              ],
+              "text": "As long as they were fearful, as long as they were impulsive, they would be easily manipulated and will not go out of control. But Fang Yuan was not"
+            }
+          ]
+        },
+        {
+          "id": "birds-and-fortune",
+          "title": "Birds, food, and fortune",
+          "kind": "Fragment",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                132,
+                132
+              ],
+              "text": "Birds die for food, people die for fortune, these situations,"
+            }
+          ]
+        },
+        {
+          "id": "letting-go-fragment",
+          "title": "An incomplete line on letting go",
+          "kind": "Fragment",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                136,
+                136
+              ],
+              "text": "Only people like who can give up what is needed and can have a great achievement."
+            }
+          ]
+        },
+        {
+          "id": "brute-fragment",
+          "title": "A line without its subject",
+          "kind": "Fragment",
+          "attribution": null,
+          "chapter": null,
+          "spoken_summary": null,
+          "passages": [
+            {
+              "source_lines": [
+                213,
+                213
+              ],
+              "text": "He was not a brainless brute."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

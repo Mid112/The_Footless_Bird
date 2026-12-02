@@ -1,0 +1,230 @@
+{
+  "lessons": [
+    {
+      "id": "devotion",
+      "trait": "Devotion",
+      "title": "Give your wings a direction",
+      "quote": "Because it has no legs, only wings, thus it has no choice but to fly. When it lands, that signifies its destruction.",
+      "credit": "Fang Yuan · Chapter 227",
+      "source": {
+        "label": "Chapter 227 · Footless bird, spread your wings and fly!",
+        "url": "https://www.webnovel.com/book/7996858406002505/27918811952901875"
+      },
+      "voice": [
+        "I have seen the footless bird take to the air. Its body has already settled the question of whether it will fly. You have a choice that it lacks. Make that choice while your judgement is clear, before the world has a chance to make it for you.",
+        "Choose a destination that could hold your interest through a hundred ordinary mornings. Write it in words you can understand on a bad day. Then look at tomorrow. Where, precisely, have you set aside time for it? Every destination you name without giving it time belongs to your imagination.",
+        "Land for the night when you need to. Your strength can be restored. The direction you set at dawn is what I want you to remember."
+      ],
+      "instruction": "Give the aim twenty minutes tomorrow before you open your messages. Decide tonight what those minutes will produce. Lay out the book, the tools, or the unfinished draft where you will begin.",
+      "question": "What work would I return to if the first hundred people to see it were indifferent?",
+      "companion": null,
+      "wording": null,
+      "related": {
+        "label": "Chapter 228 · The bird’s last descent",
+        "url": "https://www.webnovel.com/book/7996858406002505/27919144007560954"
+      }
+    },
+    {
+      "id": "river",
+      "trait": "Perseverance",
+      "title": "Take the next step in the river",
+      "quote": "All I have left is an expressionless face, my gaze is as tough as a monolith, only perseverance remains in my heart.",
+      "credit": "Fang Yuan’s inner monologue · Chapter 1285",
+      "source": {
+        "label": "Chapter 1285 · Fang Yuan’s Perseverance!",
+        "url": "https://en.webnovel.com/book/32605619408374705/88524835268918719"
+      },
+      "voice": [
+        "In Reverse Flow River I had only the strength that remained in my body. There was a time when I cried out against what happened to me, and a time when it made me laugh. In the river I could spend the next breath asking whether I felt equal to the crossing. Or I could use that breath to take another step.",
+        "You will have days on which the wish that began the journey seems very far away. Do the part you can still do while the wish is quiet. You may carry grief, anger, or fatigue to the work. Let each tell you something about your condition. The next step is yours to choose."
+      ],
+      "instruction": "Decide what your minimum effort looks like on a difficult day. On your next one, complete that small task. If you miss it, resume at the next planned time and find out what made the task too large.",
+      "question": "What piece of this work can I carry out on a day when I feel nothing for it?",
+      "companion": {
+        "text": "If one did not even try, it would be absolutely hopeless.",
+        "credit": "Collected narration"
+      },
+      "wording": null,
+      "related": null
+    },
+    {
+      "id": "relationships",
+      "trait": "Independence of judgment",
+      "title": "Let the islands meet",
+      "quote": "Humans are like isolated islands, floating in the sea of fate.",
+      "credit": "Narration about Fang Yuan · Chapter 131",
+      "source": {
+        "label": "Chapter 131 · Loneliness is the deepest darkness",
+        "url": "https://www.webnovel.com/book/7996858406002505/25307205817385169"
+      },
+      "voice": [
+        "I have watched people draw together for affection, advantage, and sometimes a common enemy. Once their circumstances change, some part. If you wish to understand a tie, consider how it began, what each person wants from it now, and what you would each keep doing after the immediate advantage was gone.",
+        "An island can be dear to you without becoming your compass. A companion may see a current you have missed. Hear them out. When their advice is sound, change your bearing and tell them why. When the matter is theirs to choose, let them choose it freely. Then keep the promises you made while your islands were near."
+      ],
+      "instruction": "For one shared project, ask the other person what success would look like for them. Agree on what each of you can do this week, and write down the step you can still take if their plans change.",
+      "question": "Which of my commitments did I choose, and which am I keeping only to hold someone’s approval?",
+      "companion": {
+        "text": "A droplet received in need will be repaid with a whole spring!",
+        "credit": "Collected saying"
+      },
+      "wording": {
+        "label": "Read the islands passage",
+        "url": "https://roliascan.com/read/reverend-insanity/ch131-97493/"
+      },
+      "related": null
+    },
+    {
+      "id": "regret",
+      "trait": "Resolve",
+      "title": "Decide while the road is still open",
+      "quote": "I am already on my right path, I have no regrets even if I die.",
+      "credit": "Fang Yuan · Chapter 169",
+      "source": {
+        "label": "Chapter 169 · Finding a path",
+        "url": "https://www.webnovel.com/book/7996858406002505/25942748234314973"
+      },
+      "voice": [
+        "I could spend a hundred years watching the road pass before my eyes. I would still have only the portion I had walked. I want to live because there is more to see and do. The finiteness of the journey is precisely why I ask what I would be glad to have attempted if I reached the end today.",
+        "If you are waiting, name what you expect the wait to teach you. Give the question a date. When it arrives, decide with the facts you have. Write down the reason. If the outcome is poor, that record will show you whether your judgment needs correction or whether the risk you accepted simply came to pass."
+      ],
+      "instruction": "Pick one decision you keep postponing. Write the cost of acting, the cost of waiting, and the one fact that could change your mind. Take a reversible step this week, such as sending a draft or asking for a conversation.",
+      "question": "What would I regret leaving entirely untried?",
+      "companion": {
+        "text": "The only thing lacking in this world is a medicine for regret.",
+        "credit": "Goodreads community quotation · chapter unverified"
+      },
+      "wording": {
+        "label": "Goodreads · companion wording",
+        "url": "https://www.goodreads.com/author/quotes/17958335.Gu_Zhen_Re"
+      },
+      "related": {
+        "label": "Read Fang Yuan’s full speech",
+        "url": "https://www.pyg-kit.com/en/books/reverend-insanity/chapters/78123"
+      }
+    },
+    {
+      "id": "immortality",
+      "trait": "Single-minded pursuit",
+      "title": "Know what the gold is for",
+      "quote": "For the sake of immortality, wealth, beauty, reputation, status, I can make use of all of them, and I can also discard them as easily!",
+      "credit": "Fang Yuan · Chapter 289",
+      "source": {
+        "label": "Chapter 289 · Can’t stop me",
+        "url": "https://jordan11.org/novel11/reverend-insanity/chapter-289"
+      },
+      "voice": [
+        "In Shang clan city I saw men weigh their standing every time they entered a room. I could use standing to reach something I wanted. I could also let it go. I had already decided what I meant to live for. A louder room could do nothing to improve that answer.",
+        "If you would inherit anything from me, inherit the habit of weighing a reward against the life it will cost you. A title may buy time or give you work worth doing. It may also fill the week with duties that keep you from the work you originally came to do. Measure the week. It will tell you what the title is worth.",
+        "The verse begins with grass beneath my feet. Remember where your own feet are today. Mountains and rivers can wait while you finish the work within reach."
+      ],
+      "instruction": "List three things competing for your attention. For each one, write the specific work it enables. Set aside the first obligation you can responsibly drop that gives no good answer. Put the time you recover into your chosen aim.",
+      "question": "If the title went away tomorrow, which part of the work would I still choose?",
+      "companion": {
+        "text": "Because hardships strengthen resolve, the strong-minded will not be lured by worldly affairs.\nToday I step on grass; later I shall step on mountains and rivers!\nFrom today, I will walk on the path of supremacy!\nSweep the earth and laugh at the world.\nTread the green mountains; step on the blue seas; bind the blue dragon; assault the sky!\nBath in difficulties and sharpen the demonic soul; lift the flag and sing in triumph; defy heaven, defy fate, defy the universe!",
+        "credit": "Fang Yuan · collected verse"
+      },
+      "wording": null,
+      "related": null
+    },
+    {
+      "id": "persistence",
+      "trait": "Adaptation",
+      "title": "Search the mountain wall",
+      "quote": "No matter what setbacks he faced, they only became firewood that allowed the demonic ambitions in his heart to burn even more brightly.",
+      "credit": "Narration about Fang Yuan · from the collection",
+      "source": {
+        "label": "Chapter 16 · The mountain wall",
+        "url": "https://www.webnovel.com/book/reverend-insanity_7996858406002505/taking-as-much-as-possible-that-one-can-take_21567852939110349"
+      },
+      "voice": [
+        "For seven days I looked for a cave beneath the ground. I had believed an account from my previous life. The cave was inside a mountain wall, and the smell of green bamboo wine led the Liquor Worm out. My effort had been real. My picture of the place had been wrong.",
+        "After several attempts end the same way, ask which detail you have treated as certain. Keep a record of what you actually saw. A useful test should be small enough to repeat and precise enough to teach you something. Then go back to the search with what you now know."
+      ],
+      "instruction": "Take a problem you have failed to solve twice. Write one fact you observed and one assumption you made. Run a short test aimed at the assumption. Record what would lead you to change your approach.",
+      "question": "What have I been calling persistence that is really a refusal to check my map?",
+      "companion": null,
+      "wording": null,
+      "related": null
+    },
+    {
+      "id": "patience",
+      "trait": "Patient preparation",
+      "title": "Set the jars out in advance",
+      "quote": "A little impatience can spoil great plans.",
+      "credit": "Collected passage · Before the Leap",
+      "source": {
+        "label": "Chapter 23 · The orchid petals and the wine",
+        "url": "https://www.webnovel.com/book/7996858406002505/21632255436843318"
+      },
+      "voice": [
+        "Wine and petals seem small when you think only of the inheritance. A missing ingredient can put an end to the grandest plan. I would rather lay out the jars while I have time to check them than discover which one is empty when the door is already open.",
+        "You may feel an urge to begin the visible part first. Look for the dependency that could stop you halfway through. Take care of it quietly. Once your conditions are met, set a time to act. There is no profit in polishing a preparation that has already served its purpose."
+      ],
+      "instruction": "Choose a task due in the next two weeks. Identify three things it depends on, then resolve the one most likely to cost you time. Schedule the first attempt before you finish preparing.",
+      "question": "What will I wish I had prepared by the time the opportunity arrives?",
+      "companion": null,
+      "wording": null,
+      "related": null
+    },
+    {
+      "id": "strategy",
+      "trait": "Strategic judgment",
+      "title": "Walk past the first bargain",
+      "quote": "Fine details often decided in one’s victory or defeat.",
+      "credit": "Collected passage · Before the Leap",
+      "source": {
+        "label": "Chapter 39 · Two opportunities at the caravan",
+        "url": "https://www.webnovel.com/book/7996858406002505/21887780774804928"
+      },
+      "voice": [
+        "I knew of two opportunities at the caravan. Take the price of the first one seriously. What matters as much is what you would still have in your purse when the second arrives. A good bargain can leave you unable to take the one you came for.",
+        "When someone puts an offer in front of you, ask what problem it solves for them and what it costs you to accept. Look at the constraints before reading motives into the person. Build a second option you can take honestly. A man who can walk away has the leisure to notice more."
+      ],
+      "instruction": "Before a negotiation or commitment, write down one minimum you need, the other person’s likely constraints, and your best available alternative. Ask one direct question that tests your reading before you agree.",
+      "question": "What would I notice about this offer if I could comfortably decline it?",
+      "companion": null,
+      "wording": null,
+      "related": null
+    },
+    {
+      "id": "composure",
+      "trait": "Composure",
+      "title": "Cross the river you have",
+      "quote": "At times, what defeats a person is not a strong enemy but one’s own heart.",
+      "credit": "Collected passage · Firewood",
+      "source": {
+        "label": "Chapter 6 · The awakening ceremony",
+        "url": "https://www.webnovel.com/book/7996858406002505/21545127210182261"
+      },
+      "voice": [
+        "At the awakening ceremony the river measured each of us in steps. I could compare mine with Fang Zheng’s for the rest of the day. It would still be the same river, and I would still have my own aptitude to cultivate with.",
+        "When the result is announced, let the feeling run its course long enough for you to hear what was actually said. Write down the result in plain words. Then write the advantage that remains. The first number is a condition of your work. It cannot do the rest of your thinking for you."
+      ],
+      "instruction": "After an upsetting result, make two short lists. Put facts you can verify on the first and the choices you still control on the second. Choose one action from the second list once your first reaction has settled.",
+      "question": "What would I do next if I gave this result its actual size?",
+      "companion": null,
+      "wording": null,
+      "related": null
+    },
+    {
+      "id": "independence",
+      "trait": "Freedom to let go",
+      "title": "Decline a good offer",
+      "quote": "Everyone has their own paths, no matter how wide others’ path is, it might not suit you.",
+      "credit": "Collected passage · A road of one’s own",
+      "source": {
+        "label": "Chapter 271 · Shang Yan Fei’s offers",
+        "url": "https://www.webnovel.com/book/7996858406002505/28756820218674383"
+      },
+      "voice": [
+        "When a powerful man makes you an offer, it is easy to hear the rank of the man and miss the terms of the offer. Ask where it will leave you after the first pleasure of having been chosen has worn off.",
+        "I would accept a useful foothold. I would also leave it once it could carry me no farther. If you have taken something on in good faith, settle your obligations before you leave. And when you are free to go, go without waiting for the people at the table to understand the road you have chosen."
+      ],
+      "instruction": "Take a good opportunity you are unsure about. Compare a normal week with it to a normal week without it. Count the hours and obligations. Say yes only when you can name which part of your aim it serves.",
+      "question": "Which opportunity would I decline if nobody could see that it had been offered?",
+      "companion": null,
+      "wording": null,
+      "related": null
+    }
+  ]
+}
